@@ -1,0 +1,36 @@
+body {
+    font-family: 'Inter', sans-serif;
+    
+}
+
+.loader {
+    border: 4px solid rgba(0, 0, 0, 0.1); 
+    border-left-color: #3498db; 
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.heart-icon.favorited {
+    fill: #ef4444;
+    color: #ef4444;
+}
+
+.tab-btn.active {
+    border-color: #2563eb; 
+    color: #2563eb; 
+}
+
+
+#statusFilter {
+    border: 2px solid #3498db; 
+    padding: 5px; 
+    border-radius: 5px; 
+    }
